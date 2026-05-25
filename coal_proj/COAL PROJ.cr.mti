@@ -1,0 +1,78 @@
+D:/UNI/Processor.v {1 {vlog -work work -vopt -stats=none D:/UNI/Processor.v
+Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018
+-- Compiling module Processor
+
+Top level modules:
+	Processor
+
+} {} {}} D:/UNI/CU.v {1 {vlog -work work -vopt -stats=none D:/UNI/CU.v
+Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018
+-- Compiling module ControlUnit
+
+Top level modules:
+	ControlUnit
+
+} {} {}} D:/UNI/SignExtender.v {1 {vlog -work work -vopt -stats=none D:/UNI/SignExtender.v
+Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018
+-- Compiling module SignExtender
+
+Top level modules:
+	SignExtender
+
+} {} {}} D:/UNI/InstMem.v {1 {vlog -work work -vopt -stats=none D:/UNI/InstMem.v
+Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018
+-- Compiling module InstMem
+
+Top level modules:
+	InstMem
+
+} {} {}} D:/UNI/Processor_tb.v {1 {vlog -work work -vopt -stats=none D:/UNI/Processor_tb.v
+Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018
+-- Compiling module Processor_tb
+
+Top level modules:
+	Processor_tb
+
+} {} {}} D:/UNI/ALU_CU.v {1 {vlog -work work -vopt -stats=none D:/UNI/ALU_CU.v
+Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018
+-- Compiling module ALUControl
+
+Top level modules:
+	ALUControl
+
+} {} {}} D:/UNI/DataMem.v {1 {vlog -work work -vopt -stats=none D:/UNI/DataMem.v
+Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018
+-- Compiling module DataMem
+
+Top level modules:
+	DataMem
+
+} {} {}} D:/UNI/RegFile.v {1 {vlog -work work -vopt -stats=none D:/UNI/RegFile.v
+Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018
+-- Compiling module RegFile
+
+Top level modules:
+	RegFile
+
+} {} {}} D:/UNI/ALU.v {1 {vlog -work work -vopt -stats=none D:/UNI/ALU.v
+Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018
+-- Compiling module ALU
+
+Top level modules:
+	ALU
+
+} {} {}} D:/UNI/DataPath.v {1 {vlog -work work -vopt -stats=none D:/UNI/DataPath.v
+Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018
+-- Compiling module Datapath
+
+Top level modules:
+	Datapath
+
+} {} {}} D:/UNI/PC.v {1 {vlog -work work -vopt -stats=none D:/UNI/PC.v
+Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018
+-- Compiling module PC
+
+Top level modules:
+	PC
+
+} {} {}}
